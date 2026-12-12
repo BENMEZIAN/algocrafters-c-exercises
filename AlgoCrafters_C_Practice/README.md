@@ -12,6 +12,8 @@ A collection of independent C practice programs based on the AlgoCrafters lesson
 7. String handling functions (`strlen`, `strcpy`, `strcat`, `strcmp`)
 8. Structures and `typedef`
 9. Arrays of structures
+10. File handling
+11. Pointers
 
 ## Compile and run
 Each `.c` file has its own `main()` function. Compile and run files individually:
