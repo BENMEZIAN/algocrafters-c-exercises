@@ -3,6 +3,7 @@
 A collection of independent C practice programs based on the AlgoCrafters lessons.
 
 ## Topics
+### Level 1
 1. Fundamentals
 2. Functions
 3. Scope and lifetime
