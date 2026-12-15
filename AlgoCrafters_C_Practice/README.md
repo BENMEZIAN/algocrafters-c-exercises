@@ -14,6 +14,7 @@ A collection of independent C practice programs based on the AlgoCrafters lesson
 9. Arrays of structures
 10. File handling
 11. Pointers
+12. Dynamic allocation
 
 ## Compile and run
 Each `.c` file has its own `main()` function. Compile and run files individually:
