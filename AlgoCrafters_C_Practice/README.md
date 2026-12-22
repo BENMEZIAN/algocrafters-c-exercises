@@ -16,6 +16,8 @@ A collection of independent C practice programs based on the AlgoCrafters lesson
 10. File handling
 11. Pointers
 12. Dynamic allocation
+### Level 2
+13. Arrays as Data Structures
 
 ## Compile and Run Using Embarcadero Dev-C++
 
