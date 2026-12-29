@@ -18,6 +18,7 @@ A collection of independent C practice programs based on the AlgoCrafters lesson
 12. Dynamic allocation
 ### Level 2
 13. Arrays as Data Structures
+14. Linked Lists
 
 ## Compile and Run Using Embarcadero Dev-C++
 
